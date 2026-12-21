@@ -81,5 +81,5 @@ olist-delivery-performance-sql/
 
 ## Autor
 
-**Pablo [apellido]** — Ingeniero de organización · Supply chain · SQL · Python · Power BI
-[LinkedIn](https://www.linkedin.com/in/tu-perfil)
+**Pablo Pérez** — Ingeniero de organización · Supply chain · SQL · Python · Power BI
+[LinkedIn](www.linkedin.com/in/pablo-p-34a144231)
