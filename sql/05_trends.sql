@@ -1,0 +1,12 @@
+-- =====================================================================
+-- Proyecto : Puntualidad de entregas en e-commerce (Olist)
+-- Fichero  : 05_trends.sql
+-- Bloque 4 : Tendencia
+-- Motor    : PostgreSQL 19
+-- =====================================================================
+-- Preguntas:
+--   9. Evolución mensual de pedidos y % de puntualidad, con media móvil
+--      de 3 meses (AVG() OVER) y variación respecto al mes anterior (LAG()).
+-- =====================================================================
+
+-- (pendiente — fase 3)

@@ -1,0 +1,18 @@
+-- =====================================================================
+-- Proyecto : Puntualidad de entregas en e-commerce (Olist)
+-- Fichero  : 02_service_level.sql
+-- Bloque 1 : Nivel de servicio
+-- Motor    : PostgreSQL 19
+-- =====================================================================
+-- Preguntas:
+--   1. ¿Qué % de pedidos entregados llega después de la fecha estimada?
+--      Global y por mes.
+--   2. Cuando hay retraso, ¿de cuántos días? Media, mediana y
+--      distribución por tramos.
+--   3. Lead time total (compra → entrega) y desglosado por etapas:
+--      aprobación, preparación del vendedor (aprobación → transportista)
+--      y transporte (transportista → cliente).
+--      ¿Dónde se pierde más tiempo?
+-- =====================================================================
+
+-- (pendiente — fase 3)

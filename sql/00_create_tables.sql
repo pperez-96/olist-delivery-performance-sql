@@ -1,0 +1,21 @@
+-- =====================================================================
+-- Proyecto : Puntualidad de entregas en e-commerce (Olist)
+-- Fichero  : 00_create_tables.sql
+-- Fase     : 2 — Carga de datos
+-- Motor    : PostgreSQL 19
+-- Requisito: base de datos `olist` creada con codificación UTF-8
+-- =====================================================================
+-- Objetivo:
+--   Crear las 9 tablas del dataset con sus tipos de dato, claves
+--   primarias y claves foráneas, y cargar los CSV de data/raw/.
+--
+-- Orden de creación (primero las tablas sin dependencias):
+--   1. customers, sellers, products, product_category_name_translation,
+--      geolocation
+--   2. orders            (→ customers)
+--   3. order_items       (→ orders, products, sellers)
+--   4. order_payments    (→ orders)
+--   5. order_reviews     (→ orders)
+-- =====================================================================
+
+-- (pendiente — fase 2)

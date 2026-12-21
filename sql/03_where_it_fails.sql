@@ -1,0 +1,16 @@
+-- =====================================================================
+-- Proyecto : Puntualidad de entregas en e-commerce (Olist)
+-- Fichero  : 03_where_it_fails.sql
+-- Bloque 2 : Dónde falla
+-- Motor    : PostgreSQL 19
+-- =====================================================================
+-- Preguntas:
+--   4. Puntualidad por estado del cliente (destino) y por estado del
+--      vendedor (origen).
+--   5. Ranking de vendedores con peor puntualidad (mínimo N pedidos)
+--      usando RANK().
+--   6. ¿Cumplen los vendedores la fecha límite de envío?
+--      ¿Qué parte del retraso es del vendedor y qué parte del transporte?
+-- =====================================================================
+
+-- (pendiente — fase 3)

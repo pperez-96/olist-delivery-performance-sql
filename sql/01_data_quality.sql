@@ -1,0 +1,19 @@
+-- =====================================================================
+-- Proyecto : Puntualidad de entregas en e-commerce (Olist)
+-- Fichero  : 01_data_quality.sql
+-- Fase     : 2 — Calidad de datos
+-- Motor    : PostgreSQL 19
+-- =====================================================================
+-- Comprobaciones:
+--   a. Número de filas por tabla (comparar con los CSV).
+--   b. Distribución de order_status (entregados, cancelados, etc.).
+--   c. Nulos en las fechas clave de orders.
+--   d. Fechas incoherentes (p. ej. entrega antes de la compra,
+--      entrega al transportista antes de la aprobación).
+--   e. Duplicados en claves (p. ej. varias reseñas por pedido).
+--
+-- Decisiones de limpieza: documentar aquí cada filtro aplicado y por qué
+-- (qué pedidos entran en el análisis de puntualidad y cuáles no).
+-- =====================================================================
+
+-- (pendiente — fase 2)

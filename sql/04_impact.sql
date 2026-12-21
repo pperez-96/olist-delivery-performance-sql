@@ -1,0 +1,13 @@
+-- =====================================================================
+-- Proyecto : Puntualidad de entregas en e-commerce (Olist)
+-- Fichero  : 04_impact.sql
+-- Bloque 3 : Impacto
+-- Motor    : PostgreSQL 19
+-- =====================================================================
+-- Preguntas:
+--   7. Puntuación media de las reseñas: pedidos a tiempo vs con retraso,
+--      y por tramos de retraso.
+--   8. Peso del flete sobre el precio por región de destino.
+-- =====================================================================
+
+-- (pendiente — fase 3)

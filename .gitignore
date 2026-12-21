@@ -1,0 +1,17 @@
+# Datos: se descargan de Kaggle (ver data/README.md) y no se suben al repositorio
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+
+# Credenciales y configuración local
+.env
+
+# Proyecto de DBeaver (puede guardar credenciales de conexión)
+.dbeaver/
+.project
+
+# Editores y sistema operativo
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
