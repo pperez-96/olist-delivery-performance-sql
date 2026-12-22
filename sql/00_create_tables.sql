@@ -114,7 +114,41 @@ CREATE TABLE order_reviews(
 
 	
 	
-	
+COPY customers
+FROM 'C:/Users/Public/olist/olist_customers_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY sellers
+FROM 'C:/Users/Public/olist/olist_sellers_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY products
+FROM 'C:/Users/Public/olist/olist_products_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY category_translation
+FROM 'C:/Users/Public/olist/product_category_name_translation.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY geolocation
+FROM 'C:/Users/Public/olist/olist_geolocation_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY orders
+FROM 'C:/Users/Public/olist/olist_orders_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY order_items
+FROM 'C:/Users/Public/olist/olist_order_items_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY order_payments
+FROM 'C:/Users/Public/olist/olist_order_payments_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
+
+COPY order_reviews
+FROM 'C:/Users/Public/olist/olist_order_reviews_dataset.csv'
+WITH (FORMAT csv, HEADER true, ENCODING 'UTF8');
 
 	
 	
